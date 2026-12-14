@@ -24,7 +24,7 @@ Desenvolvedor Backend
 ## Meu Portfólio
 
 <p align="center">
-  <a href="https://geodev-one.vercel.app/" target="_blank">
+  <a href="https://geodev-three.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfólio-000?style=for-the-badge&logo=vercel&logoColor=white"/>
 <div align="center">
   
@@ -70,13 +70,7 @@ Desenvolvedor Backend
 
 ---
 
-## Contato
 
-GitHub:  
-https://github.com/George-Dev04
-
-Portfólio:  
-https://geodev-one.vercel.app/
 
 
 ###
